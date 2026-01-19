@@ -1,0 +1,153 @@
+/**
+ * ===================================
+ * FILE: var/langs/en/addons/order_assignment.po
+ * Language Variables
+ * ===================================
+ */
+
+msgid ""
+msgstr "Project-Id-Version: cs-cart-latest\n"
+
+msgctxt "Addons::name::order_assignment"
+msgid "Order Assignment System"
+msgstr "Order Assignment System"
+
+msgctxt "Addons::description::order_assignment"
+msgid "Automated bulk order assignment to couriers"
+msgstr "Automated bulk order assignment to couriers with intelligent matching"
+
+msgctxt "Languages::order_assignment.unassigned_orders"
+msgid "Unassigned Orders"
+msgstr "Unassigned Orders"
+
+msgctxt "Languages::order_assignment.bulk_assignment"
+msgid "Bulk Assignment"
+msgstr "Bulk Assignment"
+
+msgctxt "Languages::order_assignment.couriers"
+msgid "Couriers"
+msgstr "Couriers"
+
+msgctxt "Languages::order_assignment.add_courier"
+msgid "Add Courier"
+msgstr "Add Courier"
+
+msgctxt "Languages::order_assignment.edit_courier"
+msgid "Edit Courier"
+msgstr "Edit Courier"
+
+msgctxt "Languages::order_assignment.assign_orders"
+msgid "Assign Orders"
+msgstr "Assign Orders"
+
+msgctxt "Languages::order_assignment.assign_selected"
+msgid "Assign Selected Orders"
+msgstr "Assign Selected Orders"
+
+msgctxt "Languages::order_assignment.assignment_mode"
+msgid "Assignment Mode"
+msgstr "Assignment Mode"
+
+msgctxt "Languages::order_assignment.automatic"
+msgid "Automatic"
+msgstr "Automatic"
+
+msgctxt "Languages::order_assignment.manual"
+msgid "Manual"
+msgstr "Manual"
+
+msgctxt "Languages::order_assignment.select_courier"
+msgid "Select Courier"
+msgstr "Select Courier"
+
+msgctxt "Languages::order_assignment.select_orders"
+msgid "Select Orders to Assign"
+msgstr "Select Orders to Assign"
+
+msgctxt "Languages::order_assignment.capacity"
+msgid "Capacity"
+msgstr "Daily Capacity"
+
+msgctxt "Languages::order_assignment.assigned"
+msgid "Assigned"
+msgstr "Assigned Today"
+
+msgctxt "Languages::order_assignment.available"
+msgid "Available"
+msgstr "Available Slots"
+
+msgctxt "Languages::order_assignment.daily_capacity"
+msgid "Daily Capacity"
+msgstr "Daily Capacity"
+
+msgctxt "Languages::order_assignment.max_weight"
+msgid "Max Weight (kg)"
+msgstr "Max Weight (kg)"
+
+msgctxt "Languages::order_assignment.vehicle_type"
+msgid "Vehicle Type"
+msgstr "Vehicle Type"
+
+msgctxt "Languages::order_assignment.bike"
+msgid "Bike"
+msgstr "Bike"
+
+msgctxt "Languages::order_assignment.car"
+msgid "Car"
+msgstr "Car"
+
+msgctxt "Languages::order_assignment.van"
+msgid "Van"
+msgstr "Van"
+
+msgctxt "Languages::order_assignment.truck"
+msgid "Truck"
+msgstr "Truck"
+
+msgctxt "Languages::order_assignment.on_leave"
+msgid "On Leave"
+msgstr "On Leave"
+
+msgctxt "Languages::order_assignment.serviceable_locations"
+msgid "Serviceable Locations"
+msgstr "Serviceable Locations"
+
+msgctxt "Languages::order_assignment.add_location"
+msgid "Add Location"
+msgstr "Add Location"
+
+msgctxt "Languages::order_assignment.assignment_history"
+msgid "Assignment History"
+msgstr "Assignment History"
+
+msgctxt "Languages::order_assignment.no_orders_selected"
+msgid "Please select at least one order"
+msgstr "Please select at least one order"
+
+msgctxt "Languages::order_assignment.assignment_success"
+msgid "[assigned] orders assigned successfully, [failed] failed"
+msgstr "[assigned] orders assigned successfully, [failed] failed"
+
+msgctxt "Languages::order_assignment.assignment_failed"
+msgid "Assignment failed"
+msgstr "Assignment failed. Please try again."
+
+msgctxt "Languages::order_assignment.courier_updated"
+msgid "Courier updated successfully"
+msgstr "Courier updated successfully"
+
+msgctxt "Languages::order_assignment.courier_update_failed"
+msgid "Failed to update courier"
+msgstr "Failed to update courier"
+
+msgctxt "Languages::order_assignment.courier_deleted"
+msgid "Courier deleted successfully"
+msgstr "Courier deleted successfully"
+
+msgctxt "Languages::order_assignment.cannot_delete_courier_with_assignments"
+msgid "Cannot delete courier with active assignments"
+msgstr "Cannot delete courier with active assignments"
+
+msgctxt "Languages::order_assignment.order_auto_assigned"
+msgid "Order automatically assigned to courier"
+msgstr "Order automatically assigned to courier"

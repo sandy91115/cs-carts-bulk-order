@@ -1,0 +1,77 @@
+<?xml version="1.0"?>
+<addon scheme="4.0">
+    <id>order_assignment</id>
+    <version>1.0.0</version>
+    <priority>100000</priority>
+    <status>active</status>
+    <auto_install>PROFESSIONAL,MULTIVENDOR,ULTIMATE</auto_install>
+
+    <name>Order Assignment System</name>
+    <description>Production-ready bulk order assignment system with intelligent courier matching and transaction support</description>
+    
+    <supplier>Sandeep Chaudhary</supplier>
+    <supplier_link>https://cybals.com</supplier_link>
+
+    <compatibility>
+        <core_version>
+            <min>4.16.1</min>
+            <max>4.19.4</max>
+        </core_version>
+    </compatibility>
+
+    <!-- PSR-4 Autoloading -->
+    <autoload>
+        <psr4 prefix="Tygh\Addons\OrderAssignment\">src</psr4>
+    </autoload>
+
+    <!-- Installer and Bootstrap -->
+    <installer>\Tygh\Addons\OrderAssignment\Installer</installer>
+    <bootstrap>\Tygh\Addons\OrderAssignment\Bootstrap</bootstrap>
+
+    <settings edition_type="ROOT,VENDOR">
+        <sections>
+            <section id="general">
+                <name>General Settings</name>
+                <items>
+                    <item id="enable_auto_assignment">
+                        <name>Enable Auto Assignment</name>
+                        <type>checkbox</type>
+                        <default_value>Y</default_value>
+                    </item>
+
+                    <item id="assignment_mode">
+                        <name>Default Assignment Mode</name>
+                        <type>selectbox</type>
+                        <variants>
+                            <item id="AUTO">
+                                <name>Automatic</name>
+                            </item>
+                            <item id="MANUAL">
+                                <name>Manual</name>
+                            </item>
+                        </variants>
+                        <default_value>AUTO</default_value>
+                    </item>
+
+                    <item id="max_bulk_size">
+                        <name>Max Bulk Assignment Size</name>
+                        <type>input</type>
+                        <default_value>1000</default_value>
+                    </item>
+
+                    <item id="batch_size">
+                        <name>Batch Processing Size</name>
+                        <type>input</type>
+                        <default_value>100</default_value>
+                    </item>
+
+                    <item id="max_retries">
+                        <name>Max Assignment Retries</name>
+                        <type>input</type>
+                        <default_value>3</default_value>
+                    </item>
+                </items>
+            </section>
+        </sections>
+    </settings>
+</addon>
